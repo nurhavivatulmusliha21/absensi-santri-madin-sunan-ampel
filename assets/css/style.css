@@ -1,0 +1,125 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body.login-body {
+    font-family: 'Segoe UI', sans-serif;
+    background: linear-gradient(135deg, #0c422d, #176b49);
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 20px;
+}
+
+.login-container {
+    width: 100%;
+    max-width: 430px;
+    text-align: center;
+}
+
+.login-logo {
+    color: white;
+    margin-bottom: 25px;
+}
+
+.logo-icon {
+    width: 75px;
+    height: 75px;
+    border: 2px solid #d9bd72;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: auto auto 15px;
+    font-size: 38px;
+    color: #f0d58c;
+}
+
+.login-logo h1 {
+    font-size: 27px;
+    letter-spacing: 2px;
+}
+
+.login-logo p {
+    color: #dce9df;
+    margin-top: 8px;
+    font-size: 13px;
+}
+
+.login-card {
+    background: #fffdf7;
+    padding: 35px 30px;
+    border-radius: 18px;
+    box-shadow: 0 12px 35px rgba(0,0,0,0.2);
+    text-align: left;
+}
+
+.login-card h2 {
+    color: #155b3c;
+    text-align: center;
+    font-size: 25px;
+}
+
+.login-card > p {
+    color: #888;
+    text-align: center;
+    margin: 10px 0 25px;
+    font-size: 14px;
+}
+
+.login-card label {
+    display: block;
+    color: #315b45;
+    margin: 15px 0 7px;
+    font-weight: 600;
+}
+
+.login-card input {
+    width: 100%;
+    padding: 13px;
+    border: 1px solid #d9e4d9;
+    border-radius: 9px;
+    outline: none;
+    font-size: 14px;
+    background: white;
+}
+
+.login-card input:focus {
+    border-color: #218253;
+    box-shadow: 0 0 0 3px #21825320;
+}
+
+.login-card button {
+    width: 100%;
+    padding: 14px;
+    margin-top: 25px;
+    background: #176b49;
+    color: white;
+    border: none;
+    border-radius: 9px;
+    font-size: 15px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.login-card button:hover {
+    background: #0e5035;
+}
+
+.error-message {
+    background: #ffe5e5;
+    color: #bd2929;
+    padding: 12px;
+    border-radius: 8px;
+    font-size: 13px;
+}
+
+.login-container footer {
+    color: #dce9df;
+    margin-top: 25px;
+    font-size: 12px;
+}
